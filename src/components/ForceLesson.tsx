@@ -126,8 +126,8 @@ const STEPS: LessonStep[] = [
   {
     title: { fr: 'La gravité des autres mondes', en: 'The gravity of other worlds' },
     body: {
-      fr: 'Chaque planète a sa gravité. Sur la Lune, une balle tombe six fois moins vite que sur la Terre ; sur Jupiter, deux fois et demie plus vite. Plus un astre est massif, plus il attire fort.',
-      en: 'Every planet has its own gravity. On the Moon a ball falls six times more slowly than on Earth; on Jupiter, two and a half times faster. The more massive a world is, the harder it pulls.',
+      fr: 'Chaque planète a sa gravité. Sur la Lune, une balle qui tombe prend de la vitesse six fois moins vite que sur la Terre ; sur Jupiter, deux fois et demie plus vite. Plus un astre est massif, plus il attire fort.',
+      en: 'Every planet has its own gravity. On the Moon a falling ball picks up speed six times more slowly than on Earth; on Jupiter, two and a half times faster. The more massive a world is, the harder it pulls.',
     },
     visual: lang => <Worlds lang={lang} />,
     note: { fr: 'Sur la Terre, un objet qui tombe gagne <b>9,8 m/s</b> de vitesse à chaque seconde.', en: 'On Earth, a falling object gains <b>9.8 m/s</b> of speed every second.' },
