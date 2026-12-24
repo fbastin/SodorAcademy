@@ -14,6 +14,8 @@ import StoryExercise from '../components/StoryExercise';
 import ForceLesson from '../components/ForceLesson';
 import ContinentsLesson from '../components/ContinentsLesson';
 import ContinentsExercise from '../components/ContinentsExercise';
+import CapitalsLesson from '../components/CapitalsLesson';
+import CapitalsExercise from '../components/CapitalsExercise';
 import ArithmeticMeanLesson from '../components/ArithmeticMeanLesson';
 import ArithmeticMeanExercise from '../components/ArithmeticMeanExercise';
 import ArithmeticMeanMastery from '../components/ArithmeticMeanMastery';
@@ -31,13 +33,13 @@ import { ReadingNotesLesson, RhythmLesson, IntervalsScalesLesson, ChordsLesson }
 const EXERCISES: Record<string, React.ComponentType<any>> = {
   FractionMultiplication, FractionAddition, SimpleFractionAddition, FractionIntegerAddition,
   ArithmeticMeanExercise, ArithmeticMeanMastery, ArithmeticMeanWordProblems, LCMExercise,
-  ContinentsExercise, PianoSequence,
+  ContinentsExercise, CapitalsExercise, PianoSequence,
 };
 
 // The lessons: steps to read, then the exercise they lead to.
 const LESSONS: Record<string, React.ComponentType<any>> = {
   ArithmeticMeanLesson, FractionAdditionLesson, LCMLesson, PrismsLesson, ForceLesson,
-  ContinentsLesson, SoundWavesLesson,
+  ContinentsLesson, CapitalsLesson, SoundWavesLesson,
   ElectricityLesson, MagnetsLesson, GearsLesson, SolarSystemLesson, AcidsBasesLesson,
   TimesTablesLesson, DivisionLesson, EarthLesson, FirstProgramLesson,
   ReadingNotesLesson, RhythmLesson, IntervalsScalesLesson, ChordsLesson,

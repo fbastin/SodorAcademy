@@ -24,6 +24,9 @@ their programme and their look. It speaks French and English.
   inside `src/components/ExerciseFrame.tsx`. The music theory lessons
   (`src/lessons/MusicLessons.tsx`) draw their staves with the Practice Room's engraver,
   `window.MUSIC_STAFF` from `/Practice/skills-musique.js`, loaded with the exercises.
+- **Capitals** (`src/content/capitals.ts`): the places of the capitals lesson and challenge.
+  Their maps, `src/content/capitalMaps.json`, are drawn from Natural Earth (public domain)
+  by `scripts/build-capital-maps.py`: a place added to one must be added to the other.
 - **Quiz questions**: the banks are in English (`src/services/localData.ts`,
   `src/services/questions/*.json`); `src/services/questions/fr/<subject>.json` translates
   each question by its id, options in the same order (the right answer is found by its

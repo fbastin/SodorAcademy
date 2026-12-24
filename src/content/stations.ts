@@ -279,8 +279,8 @@ export const STATIONS: Station[] = [
     title: { fr: 'Géographie', en: 'Geography' },
     place: { fr: 'Peel Godred', en: 'Peel Godred' },
     desc: {
-      fr: 'Les continents, les océans, la Terre qui tourne et les saisons.',
-      en: 'Continents, oceans, the turning Earth and the seasons.',
+      fr: 'Les continents, les océans, les capitales, la Terre qui tourne et les saisons.',
+      en: 'Continents, oceans, capital cities, the turning Earth and the seasons.',
     },
     activities: [
       { id: 'geo-earth-lesson', kind: 'lesson', component: 'EarthLesson', next: 'geo-quiz',
@@ -292,6 +292,12 @@ export const STATIONS: Station[] = [
       { id: 'geo-continents-exercise', kind: 'exercise', component: 'ContinentsExercise',
         title: { fr: 'Le défi des continents', en: 'The Continents Challenge' },
         desc: { fr: 'Reconnaître chaque continent.', en: 'Recognise each continent.' } },
+      { id: 'geo-capitals-lesson', kind: 'lesson', component: 'CapitalsLesson', next: 'geo-capitals-exercise',
+        title: { fr: 'Les capitales', en: 'Capital Cities' },
+        desc: { fr: 'Celles des provinces du Canada et des pays du monde, sur des cartes à explorer.', en: 'Those of Canada’s provinces and of the world’s countries, on maps to explore.' } },
+      { id: 'geo-capitals-exercise', kind: 'exercise', component: 'CapitalsExercise',
+        title: { fr: 'Le défi des capitales', en: 'The Capitals Challenge' },
+        desc: { fr: 'Retrouver la capitale d’un pays, d’une province ou d’un territoire.', en: 'Find the capital of a country, a province or a territory.' } },
       { id: 'geo-quiz', kind: 'quiz',
         title: { fr: 'Le quiz de Peel Godred', en: 'The Peel Godred Quiz' },
         desc: { fr: 'Capitales, points cardinaux, rivières et climat, à ton niveau.', en: 'Capitals, compass points, rivers and weather, at your level.' } },
