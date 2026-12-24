@@ -303,6 +303,9 @@ export const STATIONS: Station[] = [
         desc: { fr: 'Capitales, points cardinaux, rivières et climat, à ton niveau.', en: 'Capitals, compass points, rivers and weather, at your level.' } },
     ],
     links: [
+      { href: '/Geography-for-kids/capitals-lesson.html?lang={lang}', card: '/Geography-for-kids/cards/capitals.jpg',
+        title: { fr: 'Les capitales du monde', en: 'Capitals of the World' },
+        desc: { fr: 'La leçon complète : 195 pays, un globe en 3D, les villes pièges et les records.', en: 'The full lesson: 195 countries, a 3D globe, trick cities and records.' } },
       { href: PHYS('earth'), card: '/Physics-for-kids/cards/earth.jpg',
         title: { fr: 'La Terre', en: 'Earth' },
         desc: { fr: 'Un globe en 3D : le jour et la nuit, les fuseaux horaires, les saisons.', en: 'A 3D globe: day and night, time zones, the seasons.' } },
